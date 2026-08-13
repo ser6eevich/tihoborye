@@ -1,0 +1,14 @@
+.vercel
+node_modules
+dist
+.DS_Store
+design-qa*.png
+implementation-*.png
+audit/
+AGENTS.md
+design-qa.md
+public/assets/*.png
+public/assets/hero-day.mp4
+public/assets/hero-evening.mp4
+public/assets/cabin-duo.jpg
+public/assets/cabin-duo-v2.jpg
